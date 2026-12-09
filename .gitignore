@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+bench/.tmp_in/
+bench/.tmp_out/
+bench/run1.tmp
